@@ -1,0 +1,23 @@
+# Environments
+.venv/
+.python-version
+
+# Downloaded native binaries (fetched by scripts/download_minio.sh)
+bin/
+
+# Generated data / local server state -- all reproducible via scripts/setup.sh
+data/
+feature_repo/data/
+.dagster_home/
+mlflow.db
+*.db
+
+# Local secrets/config
+.env
+
+# Python
+__pycache__/
+*.pyc
+
+# Notebook checkpoints
+.ipynb_checkpoints/
